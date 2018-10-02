@@ -4,3 +4,5 @@ Cubinote Bluetooth SDK provides multiple platforms APIs for third-party applicat
 
 Supported Platforms
 Windows, iOS, Android, Mac (under developing).
+
+For detailed information, please open document in Docs folder. Thank you.
